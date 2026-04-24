@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xander van de Linde — Digital Growth Marketer</title>
+  <meta name="description" content="Digital marketer focused on growth, social strategy, and AI-powered execution. Based in Belgium.">
+
+  <!-- Open Graph — covers LinkedIn, WhatsApp, Facebook, Instagram, iMessage, Telegram -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Xander van de Linde">
+  <meta property="og:title" content="Xander van de Linde — Digital Growth Marketer">
+  <meta property="og:description" content="Digital marketer focused on growth, social strategy, and AI-powered execution. Based in Belgium.">
+  <!-- TODO: Replace with your deployed domain once live, e.g. https://xandervandelinde.com -->
+  <meta property="og:url" content="https://xandervandelinde.com">
+  <!-- TODO: Replace with absolute URL to preview image once live, e.g. https://xandervandelinde.com/preview.jpg -->
+  <meta property="og:image" content="https://xandervandelinde.com/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Xander van de Linde — Digital Growth Marketer">
+  <meta name="twitter:description" content="Digital marketer focused on growth, social strategy, and AI-powered execution. Based in Belgium.">
+  <meta name="twitter:image" content="https://xandervandelinde.com/preview.jpg">
+
+  <!-- Browser chrome colour (Android, Safari pinned tab) -->
+  <meta name="theme-color" content="#080808">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Custom cursor (desktop only) -->
+  <div class="cursor" id="cursor"></div>
+
+
+  <!-- Scroll progress line (desktop only) -->
+  <div class="scroll-line">
+    <div class="scroll-line__fill" id="scrollFill"></div>
+  </div>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo">XVDL</a>
+      <div class="nav__links">
+        <a href="#about" class="nav__link">About</a>
+        <a href="#work" class="nav__link">Work</a>
+        <a href="#projects" class="nav__link">Projects</a>
+        <a href="#contact" class="nav__link">Contact</a>
+      </div>
+      <button class="nav__burger" id="navBurger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="nav__mobile" id="navMobile">
+      <a href="#about" class="nav__mobile-link">About</a>
+      <a href="#work" class="nav__mobile-link">Work</a>
+      <a href="#projects" class="nav__mobile-link">Projects</a>
+      <a href="#contact" class="nav__mobile-link">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+    <div class="hero__orb hero__orb--1"></div>
+    <div class="hero__orb hero__orb--2"></div>
+    <div class="hero__content">
+      <span class="hero__eyebrow">Digital Growth Marketer</span>
+      <h1 class="hero__name">
+        <span class="hero__line" data-text="XANDER">XANDER</span>
+        <span class="hero__line" data-text="VAN DE LINDE">VAN DE LINDE</span>
+      </h1>
+      <p class="hero__tagline" id="heroTagline"></p>
+      <a href="#about" class="hero__scroll" aria-label="Scroll down">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/>
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__text">
+          <span class="section-label">About</span>
+          <h2 class="section-heading">Marketer.<br>Strategist.<br>Builder.</h2>
+          <p class="about__bio">Digital marketer focused on growth, social strategy, and the integration of AI into modern workflows. I develop brand strategies, manage social presences that perform, and use data and emerging tools to build campaigns that deliver measurable results — then automate what shouldn't take hours.</p>
+          <div class="about__stats">
+            <div class="stat">
+              <span class="stat__num"><span class="count-up" data-target="27">0</span><span class="stat__plus">+</span></span>
+              <span class="stat__label">Tools mastered</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num count-up" data-target="22">0</span>
+              <span class="stat__label">Years old</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num count-up" data-target="5">0</span>
+              <span class="stat__label">Languages</span>
+            </div>
+          </div>
+        </div>
+        <div class="about__image">
+          <img src="me.jpg" alt="Xander van de Linde" style="width:100%;height:100%;object-fit:cover;border-radius:var(--r-sm);">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SAVAYA — MOST RECENT ===================== -->
+  <section class="section" id="work">
+    <div class="container">
+      <span class="section-label">Most Recent</span>
+      <div class="featured-card">
+        <div class="featured-card__meta">
+          <span class="featured-card__company">Savaya Group</span>
+          <span class="featured-card__sep">·</span>
+          <span class="featured-card__period">Oct 2025 – recently completed</span>
+        </div>
+        <h2 class="featured-card__role">Digital Marketing<br>Intern</h2>
+        <div class="brand-tabs">
+          <button class="brand-tab active" data-tab="savaya">Savaya</button>
+          <button class="brand-tab" data-tab="kitsune">Kitsune Brands</button>
+        </div>
+        <div class="brand-panel active" data-panel="savaya">
+          <p class="featured-card__desc">Executed digital marketing campaigns and managed social media for <strong>Savaya</strong>, the #1 club in Asia and #5 in the world. Coordinated content production, maintained brand presence across platforms, and produced AI-powered video content using Higgsfield.</p>
+        </div>
+        <div class="brand-panel" data-panel="kitsune">
+          <p class="featured-card__desc">Managed the Instagram presence and social strategy for <strong>Desa Kitsune, Maison Kitsune, and Café Kitsune</strong> — luxury lifestyle brands with a distinctive aesthetic and a highly engaged global audience.</p>
+        </div>
+        <div class="featured-card__chips">
+          <span class="chip">Savaya · #1 in Asia</span>
+          <span class="chip">Social Media Management</span>
+          <span class="chip">Higgsfield AI Video</span>
+          <span class="chip">Strategy</span>
+          <span class="chip">Campaign Execution</span>
+        </div>
+        <div class="media-slider">
+          <div class="media-slider__wrapper">
+            <button class="media-slider__arrow media-slider__arrow--prev" aria-label="Previous slide">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <div class="media-slider__track">
+
+            <div class="media-slide">
+              <div class="media-slide__video">
+                <iframe src="https://player.vimeo.com/video/1185924908?h=301696c25e&autoplay=1&loop=1&muted=1&title=0&byline=0&portrait=0&controls=0" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe>
+              </div>
+              <div class="media-slide__copy">
+                <h4 class="media-slide__title">AI Video Animation — Used by ANTS</h4>
+                <p class="media-slide__desc">Created this AI video animation for Desa Kitsune. The content was picked up and used by <a href="https://www.unitedants.com" target="_blank" rel="noopener" class="media-slide__link">ANTS</a> — one of the world's most respected electronic music brands, known for their iconic residency at Ushuaïa Ibiza and a global following in the millions.</p>
+              </div>
+            </div>
+
+            <div class="media-slide">
+              <div class="media-slide__video">
+                <iframe src="https://player.vimeo.com/video/1185914633?h=817e5cf0ff&autoplay=1&loop=1&muted=1&title=0&byline=0&portrait=0&controls=0" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe>
+              </div>
+              <div class="media-slide__copy">
+                <h4 class="media-slide__title">AI-Generated Social Content</h4>
+                <p class="media-slide__desc">Produced for Savaya's social media using Higgsfield AI. Took an existing drone shot of the venue, merged it with an AI-generated clip, and built a custom AI transition between the two — blending real footage with generated visuals seamlessly.</p>
+              </div>
+            </div>
+
+          </div>
+            <button class="media-slider__arrow media-slider__arrow--next" aria-label="Next slide">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+          <div class="media-slider__dots">
+            <button class="media-slider__dot active" aria-label="Slide 1"></button>
+            <button class="media-slider__dot" aria-label="Slide 2"></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CLAUDE CODE PROJECTS ===================== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <span class="section-label">The Builder</span>
+      <h2 class="section-heading">Most people talk about AI.<br>I build with it.</h2>
+      <div class="cards-grid cards-grid--3">
+
+        <article class="card">
+          <div class="card__media">
+            <img src="website generator.webp" alt="Villa Website Generator" style="width:100%;height:100%;object-fit:cover;object-position:center 71%;transform:scale(1.12);transform-origin:center 71%;">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Villa Website Generator</h3>
+            <p class="card__desc">Paste an Airbnb URL. Get a luxury, high-conversion villa website in under 2 minutes. The engine scrapes the data, organizes assets, and applies a high-end aesthetic — automatically.</p>
+            <div class="card__tags">
+              <span class="tag">Claude Code</span>
+              <span class="tag">Automation</span>
+              <span class="tag">Real Estate Tech</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__media">
+            <img src="dashboard.webp" alt="CSV Dashboard App" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">CSV Dashboard App</h3>
+            <p class="card__desc">Upload a CSV. Get instant insights and clean visualizations. Eliminates hours of manual Excel graphs — built after noticing the repetitive friction firsthand at work.</p>
+            <div class="card__tags">
+              <span class="tag">Claude Code</span>
+              <span class="tag">Data Viz</span>
+              <span class="tag">Marketing Ops</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__media">
+            <img src="villa enola.webp" alt="Full villa website — Villa Enola" style="width:100%;height:100%;object-fit:cover;object-position:center 37.5%;transform:scale(1.06);transform-origin:center 37.5%;">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Full Villa Website</h3>
+            <p class="card__desc">Complete site from structure to design to deployment — directed entirely with Claude Code. Proof that the gap between idea and live product is now smaller than ever.</p>
+            <div class="card__tags">
+              <span class="tag">Claude Code</span>
+              <span class="tag">Web Design</span>
+              <span class="tag">AI-Directed</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CREATIVE & AI CONTENT ===================== -->
+  <section class="section">
+    <div class="container">
+      <span class="section-label">Creative & AI Content</span>
+      <h2 class="section-heading">AI-powered.<br>Brand-conscious.</h2>
+      <div class="bento-grid">
+
+        <article class="card bento-card--wide">
+          <div class="bento-card__media">
+            <div class="kitsune-slider" id="kitsuneSlider">
+              <div class="kitsune-slider__track">
+                <img src="carousel/1.webp" alt="Kitsune carousel 1">
+                <img src="carousel/2.webp" alt="Kitsune carousel 2">
+                <img src="carousel/3.webp" alt="Kitsune carousel 3">
+                <img src="carousel/4.webp" alt="Kitsune carousel 4">
+                <img src="carousel/5.webp" alt="Kitsune carousel 5">
+                <img src="carousel/6.webp" alt="Kitsune carousel 6">
+              </div>
+              <div class="kitsune-slider__dots">
+                <button class="kitsune-dot active" aria-label="Slide 1"></button>
+                <button class="kitsune-dot" aria-label="Slide 2"></button>
+                <button class="kitsune-dot" aria-label="Slide 3"></button>
+                <button class="kitsune-dot" aria-label="Slide 4"></button>
+                <button class="kitsune-dot" aria-label="Slide 5"></button>
+                <button class="kitsune-dot" aria-label="Slide 6"></button>
+              </div>
+            </div>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Kitsune Carousels</h3>
+            <p class="card__desc">Managed Instagram strategy and produced carousel content for three distinct luxury lifestyle brands under the Kitsune umbrella — <strong>Desa Kitsune</strong>, <strong>Maison Kitsune</strong>, and <strong>Café Kitsune</strong>. Each brand carries its own aesthetic and audience. The work required maintaining visual consistency within each brand world while keeping the content fresh, engaging, and on-tone for a highly design-conscious global following.</p>
+            <div class="card__tags">
+              <span class="tag">Social Media</span>
+              <span class="tag">Luxury Lifestyle</span>
+              <span class="tag">Content Strategy</span>
+              <span class="tag">Instagram</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__media tiktok-metrics">
+            <div class="tiktok-metrics__header">
+              <span class="tiktok-metrics__title">Key Metrics</span>
+              <span class="tiktok-metrics__range">Jan 24 – Apr 22</span>
+            </div>
+            <div class="tiktok-metrics__grid">
+              <div class="tiktok-tile tiktok-tile--accent">
+                <span class="tiktok-tile__label">Post views</span>
+                <span class="tiktok-tile__value">2.7M</span>
+                <span class="tiktok-tile__context">in 3 months</span>
+              </div>
+              <div class="tiktok-tile">
+                <span class="tiktok-tile__label">Profile views</span>
+                <span class="tiktok-tile__value">10K</span>
+                <span class="tiktok-tile__context">new visitors</span>
+              </div>
+              <div class="tiktok-tile">
+                <span class="tiktok-tile__label">Likes</span>
+                <span class="tiktok-tile__value">24K</span>
+                <span class="tiktok-tile__context">0.9% eng. rate</span>
+              </div>
+              <div class="tiktok-tile">
+                <span class="tiktok-tile__label">Shares</span>
+                <span class="tiktok-tile__value">5,371</span>
+                <span class="tiktok-tile__context">organic spread</span>
+              </div>
+            </div>
+            <div class="tiktok-ticket-banner">
+              <span class="tiktok-ticket-banner__arrow">↗</span>
+              <span class="tiktok-ticket-banner__text">Est. <strong>1,000+</strong> ticket sales driven</span>
+            </div>
+            <a href="https://www.tiktok.com/@santos.sade" target="_blank" rel="noopener" class="tiktok-metrics__btn">View account</a>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">DayZero Festival — AI UGC</h3>
+            <p class="card__desc">Co-developed an AI UGC strategy to scale ticket sales for DayZero festival. Used AI-generated user content and a targeted social media strategy to drive authentic engagement at scale. The campaign was a success.</p>
+            <div class="card__tags">
+              <span class="tag">AI UGC</span>
+              <span class="tag">Social Strategy</span>
+              <span class="tag">Festival Marketing</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__media" style="position:relative;overflow:hidden;">
+            <iframe src="https://player.vimeo.com/video/1186142126?autoplay=1&loop=1&muted=1&title=0&byline=0&portrait=0&controls=0" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen style="position:absolute;top:-10%;left:-25%;width:150%;height:150%;border:none;"></iframe>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">AI Content for Real Estate</h3>
+            <p class="card__desc">Produced AI-generated video content for luxury real estate using Higgsfield. Took existing drone footage of high-end villa properties and transformed it with AI-generated visuals and transitions — delivering cinematic content at a fraction of traditional production costs.</p>
+            <div class="card__tags">
+              <span class="tag">Higgsfield</span>
+              <span class="tag">AI Video</span>
+              <span class="tag">Real Estate</span>
+              <span class="tag">Luxury</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PRESENTED TO THE ROOM ===================== -->
+  <section class="section">
+    <div class="container">
+      <span class="section-label">Presented to the Room</span>
+      <h2 class="section-heading">College projects that<br>landed in real boardrooms.</h2>
+      <div class="case-rows">
+
+        <div class="case-row">
+          <span class="case-row__num">01</span>
+          <div class="case-row__body">
+            <div class="case-row__content">
+              <div class="card__eyebrow">The Coca-Cola Company · Wilrijk HQ</div>
+              <h3 class="case-row__title">Fanta Boost</h3>
+              <p class="case-row__desc">Developed "Fanta Boost" — a Gen Z concept pairing Fanta's flavour with a measured dose of caffeine, matching the pace of a generation always on the move. Pitched directly at The Coca-Cola Company's Belgian headquarters alongside Yasmin Akhmetova.</p>
+              <div class="card__tags">
+                <span class="tag">Brand Strategy</span>
+                <span class="tag">Gen Z</span>
+                <span class="tag">Coca-Cola</span>
+              </div>
+            </div>
+            <div class="case-row__photo">
+              <img src="coca cola.jpg" alt="Fanta Boost — Coca-Cola presentation" style="width:100%;height:100%;object-fit:cover;">
+            </div>
+          </div>
+        </div>
+
+        <div class="case-row">
+          <span class="case-row__num">02</span>
+          <div class="case-row__body">
+            <div class="case-row__content">
+              <div class="card__eyebrow">De Appelaere · Presented to CEO & Sales Director</div>
+              <h3 class="case-row__title">Digital Marketing Strategy</h3>
+              <p class="case-row__desc">Led a team of 5 in developing a full digital marketing strategy and refreshed website mockup for De Appelaere's sustainable juice brand. Presented to CEO Janine Tazelaar and Sales director Jorn Van Rompaye.</p>
+              <div class="card__tags">
+                <span class="tag">Digital Strategy</span>
+                <span class="tag">UX Design</span>
+                <span class="tag">Sustainability</span>
+              </div>
+            </div>
+            <div class="case-row__photo">
+              <img src="appel.jpg" alt="De Appelaere — Digital Marketing Strategy presentation" style="width:100%;height:100%;object-fit:cover;">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PREVIOUS ROLES ===================== -->
+  <section class="section">
+    <div class="container">
+      <span class="section-label">Previous Roles</span>
+      <div class="role-feature">
+
+        <div class="role-feature__item">
+          <span class="role-feature__company">COBBS</span>
+          <span class="role-feature__period">Aug – Oct 2025</span>
+          <h3 class="role-feature__title">Quality Control Specialist</h3>
+          <p class="role-feature__desc">Independently managed quality control for military drones and anti-drone systems worth millions of dollars, ensuring all equipment met strict operational and safety standards.</p>
+          <div class="card__tags">
+            <span class="tag">Quality Control</span>
+            <span class="tag">Defence Tech</span>
+            <span class="tag">High Stakes</span>
+          </div>
+          <a href="https://cobbsbelux.com/en/" target="_blank" rel="noopener" class="role-feature__link">Visit website</a>
+        </div>
+
+        <div class="role-feature__divider"></div>
+
+        <div class="role-feature__item">
+          <span class="role-feature__company">SiteSpark</span>
+          <span class="role-feature__period">Mar – Dec 2023</span>
+          <h3 class="role-feature__title">Founding Partner</h3>
+          <p class="role-feature__desc">Co-founded SiteSpark from zero. Built lead generation processes and defined the core marketing strategy to drive initial traction for the early-stage venture.</p>
+          <div class="card__tags">
+            <span class="tag">Co-founder</span>
+            <span class="tag">Lead Generation</span>
+            <span class="tag">Growth Strategy</span>
+          </div>
+          <a href="https://www.sitespark.be/" target="_blank" rel="noopener" class="role-feature__link">Visit website</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EARLY PROJECTS ===================== -->
+  <section class="section">
+    <div class="container">
+      <span class="section-label">Early Projects</span>
+      <div class="project-editorial">
+
+        <div class="project-editorial__item">
+          <div class="project-editorial__header">
+            <h3 class="project-editorial__title">Gardening Business SEO Site</h3>
+            <span class="project-editorial__time">Built in 24 hours</span>
+          </div>
+          <p class="project-editorial__desc">Built a conversion-driven website and optimised the Google Business Profile for a local gardening business. Increased visibility and generated measurable leads from day one.</p>
+          <div class="project-editorial__stats">
+            <span>46.1K impressions</span>
+            <span>1.16K clicks</span>
+            <span>2.5% CTR</span>
+            <span>~$10K value generated</span>
+          </div>
+        </div>
+
+        <div class="project-editorial__item">
+          <div class="project-editorial__header">
+            <h3 class="project-editorial__title">Virtual Tour Business</h3>
+            <span class="project-editorial__time">First venture · Age 16–17</span>
+          </div>
+          <p class="project-editorial__desc">Launched a virtual tour service for restaurants and hotels. Proved the concept with a 360° tour for Yokoso Sushi (WATR NV). Didn't scale — but the client conversations, pitch skills, and resilience that followed did.</p>
+          <div class="project-editorial__stats">
+            <span>First paying client</span>
+            <span>Yokoso Sushi · WATR NV</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== THE EARLY HUSTLE ===================== -->
+  <section class="section hustle-section">
+    <div class="container">
+      <span class="section-label">The Early Hustle</span>
+      <h2 class="section-heading">Started at 16.<br>No job too big,<br>no job too small.</h2>
+    </div>
+    <div class="marquee">
+      <div class="marquee__track">
+        <div class="marquee__item"><span class="marquee__brand">SiteSpark</span><span class="marquee__role">Founding Partner · 2023</span></div>
+        <div class="marquee__sep" aria-hidden="true"></div>
+        <div class="marquee__item"><span class="marquee__brand">COBBS</span><span class="marquee__role">Quality Control Specialist · 2025</span></div>
+        <div class="marquee__sep" aria-hidden="true"></div>
+        <div class="marquee__item"><span class="marquee__brand">Aviapartner</span><span class="marquee__role">Airside Operator · Brussels Airport · 2023–2025</span></div>
+        <div class="marquee__sep" aria-hidden="true"></div>
+        <div class="marquee__item"><span class="marquee__brand">Just Eat</span><span class="marquee__role">Brand Ambassador · 2022–2023</span></div>
+        <div class="marquee__sep" aria-hidden="true"></div>
+        <div class="marquee__item"><span class="marquee__brand">McDonald's</span><span class="marquee__role">Fast Food Worker · 2021</span></div>
+        <div class="marquee__sep" aria-hidden="true"></div>
+        <div class="marquee__item"><span class="marquee__brand">La Terazza</span><span class="marquee__role">Food Server · Jul–Aug 2021</span></div>
+        <div class="marquee__sep" aria-hidden="true"></div>
+        <div class="marquee__item"><span class="marquee__brand">Carrefour</span><span class="marquee__role">Store Assistant · Jul–Aug 2020</span></div>
+        <div class="marquee__sep" aria-hidden="true"></div>
+        <!-- Duplicate for seamless loop -->
+        <div class="marquee__item" aria-hidden="true"><span class="marquee__brand">SiteSpark</span><span class="marquee__role">Founding Partner · 2023</span></div>
+        <div class="marquee__sep" aria-hidden="true"></div>
+        <div class="marquee__item" aria-hidden="true"><span class="marquee__brand">COBBS</span><span class="marquee__role">Quality Control Specialist · 2025</span></div>
+        <div class="marquee__sep" aria-hidden="true"></div>
+        <div class="marquee__item" aria-hidden="true"><span class="marquee__brand">Aviapartner</span><span class="marquee__role">Airside Operator · Brussels Airport · 2023–2025</span></div>
+        <div class="marquee__sep" aria-hidden="true"></div>
+        <div class="marquee__item" aria-hidden="true"><span class="marquee__brand">Just Eat</span><span class="marquee__role">Brand Ambassador · 2022–2023</span></div>
+        <div class="marquee__sep" aria-hidden="true"></div>
+        <div class="marquee__item" aria-hidden="true"><span class="marquee__brand">McDonald's</span><span class="marquee__role">Fast Food Worker · 2021</span></div>
+        <div class="marquee__sep" aria-hidden="true"></div>
+        <div class="marquee__item" aria-hidden="true"><span class="marquee__brand">La Terazza</span><span class="marquee__role">Food Server · Jul–Aug 2021</span></div>
+        <div class="marquee__sep" aria-hidden="true"></div>
+        <div class="marquee__item" aria-hidden="true"><span class="marquee__brand">Carrefour</span><span class="marquee__role">Store Assistant · Jul–Aug 2020</span></div>
+        <div class="marquee__sep" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EDUCATION ===================== -->
+  <section class="section">
+    <div class="container">
+      <span class="section-label">Education</span>
+      <div class="edu-list">
+
+        <div class="edu-row">
+          <span class="edu-row__period">Oct 2021 – ongoing</span>
+          <div class="edu-row__body">
+            <h3 class="edu-row__degree">Business Management — Digital Marketing</h3>
+            <span class="edu-row__school">KdG University of Applied Sciences & Arts</span>
+          </div>
+        </div>
+
+        <div class="edu-row">
+          <span class="edu-row__period">Sep 2016 – 2021</span>
+          <div class="edu-row__body">
+            <h3 class="edu-row__degree">Economics & Modern Languages</h3>
+            <span class="edu-row__school">BimSem Mechelen</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS & LANGUAGES ===================== -->
+  <section class="section">
+    <div class="container">
+      <div class="skills__grid">
+
+        <div class="skills__col">
+          <span class="section-label">Skills</span>
+          <div class="skills__groups">
+            <div class="skills__group">
+              <span class="skills__group-label">Growth & Strategy</span>
+              <div class="skills__tags">
+                <span class="tag">Growth Marketing</span>
+                <span class="tag">Social Media Strategy</span>
+                <span class="tag">SEO</span>
+                <span class="tag">SEA</span>
+                <span class="tag">Lead Generation</span>
+                <span class="tag">Marketing Strategy</span>
+                <span class="tag">Sales</span>
+              </div>
+            </div>
+            <div class="skills__group">
+              <span class="skills__group-label">Tech & Tools</span>
+              <div class="skills__tags">
+                <span class="tag">Claude Code</span>
+                <span class="tag">GA4</span>
+                <span class="tag">Webflow</span>
+                <span class="tag">WordPress</span>
+                <span class="tag">AI Tools</span>
+              </div>
+            </div>
+            <div class="skills__group">
+              <span class="skills__group-label">Content & Social</span>
+              <div class="skills__tags">
+                <span class="tag">Social Media Management</span>
+                <span class="tag">Content Creation</span>
+                <span class="tag">AI UGC</span>
+                <span class="tag">Higgsfield</span>
+                <span class="tag">Photoshop</span>
+                <span class="tag">Instagram</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills__col">
+          <span class="section-label">Languages</span>
+          <div class="langs">
+            <div class="lang">
+              <div class="lang__top">
+                <span class="lang__name">Dutch</span>
+                <span class="lang__level">C2</span>
+              </div>
+              <div class="lang__bar"><div class="lang__fill" style="--pct: 100%"></div></div>
+            </div>
+            <div class="lang">
+              <div class="lang__top">
+                <span class="lang__name">English</span>
+                <span class="lang__level">C1</span>
+              </div>
+              <div class="lang__bar"><div class="lang__fill" style="--pct: 88%"></div></div>
+            </div>
+            <div class="lang">
+              <div class="lang__top">
+                <span class="lang__name">French</span>
+                <span class="lang__level">B2</span>
+              </div>
+              <div class="lang__bar"><div class="lang__fill" style="--pct: 70%"></div></div>
+            </div>
+            <div class="lang">
+              <div class="lang__top">
+                <span class="lang__name">German</span>
+                <span class="lang__level">B1</span>
+              </div>
+              <div class="lang__bar"><div class="lang__fill" style="--pct: 52%"></div></div>
+            </div>
+            <div class="lang">
+              <div class="lang__top">
+                <span class="lang__name">Indonesian</span>
+                <span class="lang__level">A1</span>
+              </div>
+              <div class="lang__bar"><div class="lang__fill" style="--pct: 15%"></div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="contact__inner">
+        <h2 class="contact__heading">Let's build<br>something.</h2>
+        <div class="contact__actions">
+          <a href="https://wa.me/32468300213" class="btn btn--primary" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            Message on WhatsApp
+          </a>
+          <!-- PLACEHOLDER: Replace href with your actual LinkedIn profile URL -->
+          <a href="https://www.linkedin.com/in/xander-van-de-linde-892b78273/" class="btn btn--secondary" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+            </svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <span class="footer__name">Xander van de Linde</span>
+        <nav class="footer__links" aria-label="Footer navigation">
+          <a href="#about">About</a>
+          <a href="#work">Work</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <span class="footer__year">© 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
